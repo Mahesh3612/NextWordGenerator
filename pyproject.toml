@@ -1,0 +1,11 @@
+[project]
+name = "next-word-generation-api-service"
+version = "1.0.0"
+description = "FastAPI service for Gmail-like next word suggestions using GPT-2 weights."
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.30.0",
+    "torch>=2.0.0",
+    "tiktoken>=0.7.0",
+]
